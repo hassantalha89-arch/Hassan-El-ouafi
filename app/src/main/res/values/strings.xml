@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Lousin</string>
+    <string name="brand_wordmark">LOUSIN</string>
+    <string name="brand_subtitle">دار لوسان للعطور الفاخرة</string>
+    <string name="nav_boutique">المتجر</string>
+    <string name="nav_wishlist">المفضلة</string>
+    <string name="nav_bag">الحقيبة</string>
+    <string name="nav_atelier">طلباتي</string>
+    <string name="search_placeholder">ابحث عن عطر، عود، مسك أو ورد...</string>
+    <string name="hero_badge">مجموعة الخريف الملكية</string>
+    <string name="hero_title">فخامة العطر\nبصمة لا تُنسى</string>
+    <string name="hero_cta">استكشف المجموعة</string>
+    <string name="scent_finder_title">مستشار العطور الذكي (AI)</string>
+    <string name="scent_finder_subtitle">اختبار ذكي بنوتاتك المفضلة لاقتراح عطرك المثالي من لوسان</string>
+    <string name="scent_finder_cta">ابدأ الاختبار</string>
+    <string name="currency_mad">د.م.</string>
+    <string name="price_via_whatsapp">الثمن عبر واتساب</string>
+    <string name="add_to_bag">أضف إلى الحقيبة</string>
+    <string name="added_to_bag_msg">تمت إضافة العطر إلى حقيبتك</string>
+    <string name="empty_wishlist_title">قائمة المفضلة فارغة</string>
+    <string name="empty_wishlist_subtitle">احفظ عطور لوسان التي تأسر ذوقك للعودة إليها بسهولة</string>
+    <string name="empty_bag_title">حقيبة التسوق فارغة</string>
+    <string name="empty_bag_subtitle">استكشف تشكيلة لوسان المختارة وأضف لمسة من الفخامة إلى يومك</string>
+    <string name="empty_orders_title">لا توجد طلبات سابقة</string>
+    <string name="empty_orders_subtitle">ستظهر هنا طلباتك المؤكدة مع تفاصيل الشحن والتغليف الفاخر</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_favorite">إضافة إلى المفضلة</string>
+    <string name="cd_theme_toggle">تبديل المظهر الليلي والنهاري</string>
+    <string name="cd_hero_banner">صورة الحملة الإعلانية لعطور لوسان الفاخرة</string>
+    <string name="cd_loyalty_badge">نقاط الولاء لدار لوسان</string>
+    <string name="cd_whatsapp_fab">استفسار عن العطر عبر واتساب</string>
+</resources>

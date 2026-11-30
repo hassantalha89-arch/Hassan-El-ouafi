@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Lousin",
+  "description": "متجر لوسان للعطور الفاخرة — تجربة تسوق راقية لاكتشاف أرقى العطور الشرقية والفرنسية مع هرم النوتات العطرية وتخصيص الهدايا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
